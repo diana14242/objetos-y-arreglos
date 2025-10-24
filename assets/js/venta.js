@@ -1,0 +1,1 @@
+renderizarPropiedades(propiedadesVenta, "venta-propiedades");

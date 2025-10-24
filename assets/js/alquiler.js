@@ -1,0 +1,1 @@
+renderizarPropiedades(propiedadesAlquiler, "alquiler-propiedades");
